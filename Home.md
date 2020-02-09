@@ -1,3 +1,3 @@
-# head
+# Greek 1 - Spring 2020: notes
 
-Welcome to the Wolf1807 wiki! [Perseus](http://www.perseus.tufts.edu)
+## February 10, 2020
